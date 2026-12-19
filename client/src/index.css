@@ -1,0 +1,43 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6fb; color: #1f2937; }
+.container { max-width: 900px; margin: 0 auto; padding: 24px 16px 60px; }
+h1 { margin-bottom: 4px; }
+.subtitle { color: #6b7280; margin-top: 0; }
+
+.card { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-bottom: 14px; }
+.stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 16px 0; }
+.stat { background: #fff; border-radius: 10px; padding: 12px; text-align: center; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.stat-number { display: block; font-size: 1.6rem; font-weight: 700; }
+.stat-label { color: #6b7280; font-size: .85rem; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-bottom: 10px; }
+input, select, textarea { width: 100%; padding: 9px 10px; border: 1px solid #d1d5db; border-radius: 6px; font: inherit; }
+textarea { margin-bottom: 10px; resize: vertical; }
+button { padding: 8px 14px; border: 0; border-radius: 6px; background: #4f46e5; color: #fff; cursor: pointer; font: inherit; }
+button:disabled { opacity: .6; cursor: not-allowed; }
+button.secondary { background: #e5e7eb; color: #111827; }
+button.danger { background: #dc2626; }
+.actions { display: flex; gap: 8px; }
+
+.filters { display: flex; gap: 10px; margin: 18px 0 12px; }
+.filters select { max-width: 200px; }
+
+.alert { background: #fee2e2; color: #991b1b; padding: 10px 14px; border-radius: 6px; margin-bottom: 12px; list-style-position: inside; }
+.empty { text-align: center; color: #6b7280; padding: 30px 0; }
+
+.item { display: flex; justify-content: space-between; gap: 16px; }
+.item h3 { margin: 0; }
+.role { margin: 2px 0; font-weight: 500; }
+.meta, .notes { color: #6b7280; font-size: .9rem; margin: 4px 0 0; }
+.item-side { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; min-width: 140px; }
+.badge { width: auto; font-weight: 600; }
+.badge.Applied { background: #dbeafe; }
+.badge.Interview { background: #fef3c7; }
+.badge.Offer { background: #dcfce7; }
+.badge.Rejected { background: #fee2e2; }
+
+@media (max-width: 600px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .item { flex-direction: column; }
+  .item-side { align-items: flex-start; }
+}
